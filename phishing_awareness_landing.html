@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Awareness Simulation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #c0392b;
+      font-size: 28px;
+      border-bottom: 2px solid #c0392b;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      color: #2c3e50;
+      font-size: 22px;
+      margin-top: 30px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .notice {
+      background-color: #ffe6e6;
+      border-left: 6px solid #e74c3c;
+      padding: 15px;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 14px;
+      text-align: center;
+      color: #777;
+    }
+
+    .email-example {
+      margin: 30px 0;
+      background: #f2f2f2;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+
+    .email-example img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    .interactive-button {
+      margin-top: 15px;
+      background-color: #3498db;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .interactive-button:hover {
+      background-color: #2980b9;
+    }
+  </style>
+  <script>
+    function revealExplanation(id) {
+      const box = document.getElementById(id);
+      if (box.style.display === 'none') {
+        box.style.display = 'block';
+      } else {
+        box.style.display = 'none';
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>You've Been Part of a Phishing Simulation</h1>
+
+    <div class="notice">
+      This was a simulated phishing attempt as part of our internal cybersecurity awareness training.
+    </div>
+
+    <p>
+      Cyberattacks through email-based phishing remain one of the most common and dangerous threats. Understanding how to spot and report suspicious emails is critical to maintaining the security of your data and our organization.
+    </p>
+
+    <h2>⚠️ Common Signs of a Phishing Email:</h2>
+    <ul>
+      <li>Urgent requests or threats (e.g., "Act now or lose access")</li>
+      <li>Emails with generic greetings (e.g., "Dear user")</li>
+      <li>Unexpected attachments or suspicious links</li>
+      <li>Spelling or grammatical mistakes</li>
+      <li>Requests for sensitive information like passwords</li>
+    </ul>
+
+    <h2>🔍 Detailed Phishing Email Breakdown</h2>
+    <div class="email-example">
+      <img src="/mnt/data/3c36874f-3938-4ed8-a191-26ec2df8b42e.png" alt="Phishing Email Annotated Breakdown">
+      <p style="margin-top: 10px;">
+        The above image highlights real indicators of phishing:
+      </p>
+      <ul>
+        <li><strong>Urgency:</strong> Attempts to rush you with warnings like "Action Required!"</li>
+        <li><strong>Unfamiliar sender address:</strong> e.g., gmail.com instead of a company domain</li>
+        <li><strong>Generic greetings:</strong> No name personalization</li>
+        <li><strong>Suspicious links:</strong> Hover shows different URL than what appears</li>
+        <li><strong>Unexpected attachment:</strong> Dangerous file type like ".exe"</li>
+        <li><strong>Grammar mistakes:</strong> Indicates low-quality or scam attempt</li>
+      </ul>
+    </div>
+
+    <h2>✅ How to Protect Yourself:</h2>
+    <ul>
+      <li>Do not click links or download attachments from unknown sources</li>
+      <li>Verify the sender’s email address carefully</li>
+      <li>When in doubt, contact the sender through an official channel</li>
+      <li>Use multi-factor authentication wherever possible</li>
+      <li>Report phishing attempts to the IT/security team immediately</li>
+    </ul>
+
+    <p>
+      Stay cautious, stay informed — and thank you for participating in this simulation.
+    </p>
+
+    <div class="footer">
+      © 2025 Cybersecurity Awareness Program
+    </div>
+  </div>
+</body>
+</html>
